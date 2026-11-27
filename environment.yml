@@ -1,0 +1,19 @@
+name: luxr_revision
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - rdkit
+  - numpy
+  - pandas
+  - scipy
+  - biopython
+  - openbabel=3.2.1
+  - pymol-open-source=3.1.0
+  - plip
+  - matplotlib
+  - pip
+  # AutoDock Vina must be v1.1.2 (the version used for all reported docking).
+  # The conda `vina` package may install 1.2.x; install the official 1.1.2
+  # binary separately if strict reproduction is required (see docs/REPRODUCIBILITY.md).

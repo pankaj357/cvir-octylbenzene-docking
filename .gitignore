@@ -1,0 +1,55 @@
+# ============================================================
+# Manuscripts & submission materials (preserved locally only)
+# ============================================================
+manuscript/
+manuscripts/
+final_submission/
+local_submission_materials/
+submission_materials/
+*.docx
+*.doc
+*.odt
+
+# ============================================================
+# Figures & graphical outputs (regenerated locally by
+# analysis/figures/generate_*.py). Anchored to repo root so the
+# analysis/figures/ SCRIPTS are NOT ignored.
+# ============================================================
+/figures/
+*.png
+*.tif
+*.tiff
+*.jpeg
+*.jpg
+*.pse
+
+# ============================================================
+# Archives
+# ============================================================
+*.zip
+*.tar
+*.gz
+*.7z
+
+# ============================================================
+# OS / editor metadata
+# ============================================================
+.DS_Store
+__MACOSX/
+*~
+*.tmp
+*.bak
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ============================================================
+# Logs — ignore transient logs BUT keep the essential docking
+# logs required for reproducibility.
+# ============================================================
+*.log
+!docking/logs/*.log

@@ -1,0 +1,1000 @@
+MODEL 1
+REMARK VINA RESULT:      -8.0      0.000      0.000
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      29.035   9.164  -3.897  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      28.637   9.389  -6.243  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      30.445   8.355  -5.606  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      29.449   8.950  -5.323  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      27.863   9.954  -6.014  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      29.427  10.384  -8.191  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      30.178  11.245  -7.759  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      27.854   9.876  -9.760  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      28.905  10.750  -9.475  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      27.679   8.976  -8.522  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      28.908   9.023  -7.594  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      29.855  10.221  -3.233  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      30.047  11.462  -4.057  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      30.505  12.419  -3.122  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      31.209  13.548  -3.346  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      31.170  14.593  -2.451  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      31.861  15.760  -2.731  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      32.587  15.886  -3.892  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      32.622  14.846  -4.793  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      31.910  13.697  -4.523  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      33.458  17.427  -4.169  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:      -8.0      0.511      1.173
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      28.915   9.380  -3.925  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      28.601   9.525  -6.290  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      30.224   8.277  -5.548  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      29.321   9.026  -5.325  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      27.914  10.209  -6.113  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      29.485  10.311  -8.291  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      30.311  11.127  -7.911  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      27.877   9.845  -9.839  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      29.003  10.636  -9.602  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      27.617   9.050  -8.545  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      28.842   9.046  -7.611  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      30.090   9.755  -3.083  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      30.073  11.175  -2.597  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      30.467  11.924  -3.730  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      31.096  13.116  -3.778  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      31.927  13.435  -4.828  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      32.600  14.645  -4.826  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      32.447  15.533  -3.786  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      31.623  15.215  -2.731  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      30.977  13.997  -2.725  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      33.348  17.079  -3.870  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:      -7.7      3.519      7.346
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      30.345  12.252  -3.223  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      31.954  14.019  -3.253  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      31.668  12.864  -5.078  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      31.395  13.056  -3.931  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      31.794  14.123  -2.287  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      34.119  14.852  -3.099  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      34.720  13.927  -2.573  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      33.861  17.115  -3.191  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      34.749  16.107  -2.810  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      32.574  16.413  -3.664  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      32.804  14.919  -3.961  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      29.719  11.240  -4.125  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      30.232   9.842  -3.934  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      30.651   9.456  -5.228  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      29.991   9.571  -6.398  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      28.753   8.995  -6.571  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      28.121   9.085  -7.800  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      28.716   9.745  -8.850  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      29.957  10.316  -8.684  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      30.594  10.200  -7.467  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      27.823   9.821 -10.401  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:      -7.7      3.487      7.383
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      30.316  12.244  -3.295  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      31.836  14.088  -3.245  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      31.696  12.926  -5.082  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      31.359  13.100  -3.950  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      31.625  14.180  -2.288  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      34.035  14.835  -3.144  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      34.632  13.843  -2.754  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      33.852  17.102  -2.988  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      34.725  16.034  -2.768  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      32.515  16.492  -3.448  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      32.673  15.031  -3.910  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      29.789  11.201  -4.225  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      30.256   9.808  -3.919  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      30.656   9.302  -5.178  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      30.033   9.411  -6.368  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      30.621  10.084  -7.415  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      29.936  10.225  -8.610  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      28.674   9.698  -8.764  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      28.080   9.031  -7.718  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      28.755   8.918  -6.521  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      27.865   9.919 -10.347  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:      -7.7      3.376      7.296
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      30.084  11.448  -2.390  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      31.533  13.349  -2.411  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      29.392  13.696  -2.211  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      30.299  12.932  -2.350  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      32.271  12.729  -2.613  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      32.532  15.149  -3.491  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      32.353  14.880  -4.670  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      33.991  15.988  -1.955  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      33.695  15.969  -3.319  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      32.984  15.044  -1.271  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      31.776  14.733  -2.175  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      30.100  10.921  -3.787  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      30.181   9.425  -3.881  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      30.635   9.194  -5.200  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      29.985   9.392  -6.365  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      28.712   8.905  -6.554  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      28.087   9.078  -7.778  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      28.724   9.732  -8.806  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      30.000  10.214  -8.624  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      30.628  10.015  -7.412  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      27.839   9.919 -10.352  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:      -7.7      1.130      1.438
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      29.008   9.404  -3.907  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      28.643   9.515  -6.266  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      30.329   8.339  -5.546  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      29.401   9.054  -5.311  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      27.933  10.172  -6.082  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      29.500  10.304  -8.278  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      30.320  11.130  -7.908  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      27.884   9.814  -9.809  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      29.003  10.619  -9.586  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      27.644   9.021  -8.511  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      28.877   9.034  -7.588  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      29.879  10.475  -3.337  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      30.115  11.635  -4.261  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      30.246  12.740  -3.389  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      31.356  13.437  -3.069  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      31.943  14.285  -3.980  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      33.111  14.949  -3.643  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      33.690  14.771  -2.408  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      33.110  13.919  -1.497  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      31.963  13.239  -1.848  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      35.194  15.677  -2.053  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:      -7.6      3.409      7.233
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      30.094  11.930  -2.514  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      31.239  13.942  -3.106  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      32.001  12.787  -1.423  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      31.185  12.933  -2.282  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      30.519  14.110  -3.756  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      31.725  16.153  -2.577  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      30.860  16.424  -1.758  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      32.927  16.908  -4.360  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      32.170  17.330  -3.265  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      32.860  15.369  -4.377  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      32.379  14.795  -3.031  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      30.157  11.347  -3.888  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      30.160   9.846  -3.921  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      30.620   9.539  -5.222  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      29.967   9.646  -6.397  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      28.744   9.043  -6.583  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      28.120   9.126  -7.816  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      28.707   9.807  -8.857  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      29.933  10.405  -8.678  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      30.563  10.295  -7.457  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      27.824   9.873 -10.415  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:      -7.3      4.254      8.069
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      31.693  13.296  -4.228  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      33.559  14.601  -3.503  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      32.212  13.810  -1.985  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      32.496  13.941  -3.138  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      33.746  14.783  -4.453  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      34.775  16.509  -2.968  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      34.088  17.401  -3.444  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      36.896  15.749  -2.629  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      36.153  16.898  -2.903  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      35.901  14.573  -2.612  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      34.443  15.050  -2.479  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      32.304  13.516  -5.573  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      32.963  12.300  -6.158  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      32.125  11.235  -5.753  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      31.146  10.620  -6.446  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      31.071  10.734  -7.815  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      30.024  10.135  -8.496  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      29.059   9.426  -7.819  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      29.126   9.316  -6.449  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      30.154   9.938  -5.774  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      27.746   8.676  -8.781  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:      -7.1      3.642      7.633
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      32.640  14.155  -5.103  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      31.474  15.150  -3.270  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      32.748  13.432  -2.861  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      32.278  14.197  -3.648  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      31.019  15.726  -3.927  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      29.827  14.749  -1.679  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      29.266  13.759  -2.125  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      29.551  16.756  -0.635  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      28.938  15.522  -0.862  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      30.862  16.753  -1.443  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      31.277  15.332  -1.870  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      33.407  12.921  -5.450  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      32.874  12.177  -6.640  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      31.903  11.310  -6.088  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      30.911  10.645  -6.714  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      30.727  10.766  -8.072  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      29.668  10.113  -8.681  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      28.798   9.344  -7.943  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      28.974   9.226  -6.583  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      30.014   9.901  -5.979  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      27.462   8.527  -8.813  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6
+ENDMDL
+MODEL 10
+REMARK VINA RESULT:      -7.1      1.595      2.114
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      29.401   9.757  -3.762  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      29.160   9.853  -6.138  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      29.762   7.959  -5.245  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      29.479   9.112  -5.114  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      29.012  10.821  -6.041  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      30.064  10.023  -8.273  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      31.191  10.439  -8.049  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      28.249  10.158  -9.645  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      29.620  10.414  -9.579  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      27.826   9.658  -8.251  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      29.033   9.211  -7.404  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      29.979  11.134  -3.769  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      30.317  11.668  -2.407  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      31.031  12.858  -2.680  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      30.723  14.125  -2.336  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      31.597  15.158  -2.588  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      31.278  16.441  -2.177  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      30.095  16.696  -1.521  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      29.222  15.665  -1.261  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      29.558  14.385  -1.647  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      29.758  18.387  -1.035  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6
+ENDMDL
+MODEL 11
+REMARK VINA RESULT:      -7.0      3.991      8.138
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      31.846  13.704  -4.317  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      31.354  15.358  -2.664  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      32.924  15.792  -4.109  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      32.107  15.035  -3.678  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      30.742  14.704  -2.254  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      31.980  16.448  -0.708  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      32.829  15.699  -0.250  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      30.211  17.803  -0.227  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      31.341  17.201   0.331  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      30.121  17.307  -1.683  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      31.447  16.692  -2.169  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      33.078  13.136  -4.941  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      32.862  12.543  -6.304  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      32.270  11.287  -6.035  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      31.197  10.717  -6.620  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      30.269  10.027  -5.874  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      29.204   9.408  -6.507  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      29.063   9.476  -7.874  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      29.992  10.159  -8.624  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      31.065  10.750  -7.991  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      27.651   8.654  -8.608  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6
+ENDMDL
+MODEL 12
+REMARK VINA RESULT:      -7.0      2.386      3.036
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      30.579  12.038  -4.722  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      29.780  10.769  -6.583  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      31.232   9.835  -5.255  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      30.579  10.789  -5.553  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      29.308  11.581  -6.879  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      29.545  10.004  -8.766  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      30.179  10.831  -9.404  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      27.670   8.708  -8.709  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      28.518   9.409  -9.570  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      28.177   8.973  -7.279  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      29.614   9.529  -7.267  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      31.743  12.917  -5.041  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      31.832  14.154  -4.195  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      32.674  13.772  -3.125  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      33.754  14.409  -2.631  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      35.021  14.091  -3.063  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      36.116  14.725  -2.501  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      35.952  15.672  -1.516  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      34.687  15.988  -1.076  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      33.602  15.333  -1.619  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      37.422  16.450  -0.852  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6
+ENDMDL
+MODEL 13
+REMARK VINA RESULT:      -6.9      4.126      8.101
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      31.267  12.839  -2.739  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      33.284  14.085  -2.438  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      31.725  14.948  -3.691  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      32.117  14.042  -3.018  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      33.642  13.305  -1.955  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      35.501  14.767  -2.589  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      36.021  13.837  -3.187  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      35.738  16.290  -0.910  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      36.454  15.447  -1.763  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      34.245  16.033  -1.188  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      34.022  15.301  -2.525  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      30.550  12.369  -3.963  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      31.418  11.630  -4.940  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      30.636  10.510  -5.305  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      29.917  10.312  -6.429  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      28.999   9.290  -6.510  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      28.313   9.077  -7.694  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      28.537   9.878  -8.790  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      29.459  10.896  -8.716  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      30.160  11.086  -7.544  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      27.598   9.538 -10.277  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6
+ENDMDL
+MODEL 14
+REMARK VINA RESULT:      -6.9      4.498      8.553
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      32.407  14.185  -4.791  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      33.788  15.431  -3.290  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      32.818  13.633  -2.535  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      33.003  14.400  -3.432  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      33.873  16.109  -4.000  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      34.817  17.088  -2.025  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      34.136  18.071  -2.276  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      36.929  16.302  -1.680  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      36.153  17.463  -1.665  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      36.011  15.164  -2.165  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      34.521  15.543  -2.073  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      31.733  12.856  -4.899  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      32.397  11.903  -5.850  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      31.582  10.749  -5.795  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      30.663  10.321  -6.684  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      29.598   9.548  -6.283  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      28.698   9.078  -7.225  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      28.856   9.377  -8.558  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      29.924  10.144  -8.965  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      30.832  10.585  -8.026  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      27.640   8.737  -9.707  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6
+ENDMDL
+MODEL 15
+REMARK VINA RESULT:      -6.8      2.071      2.790
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      31.052  12.008  -4.984  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      29.815  10.704  -6.560  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      31.747   9.947  -5.897  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      30.916  10.804  -5.869  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      29.171  11.447  -6.604  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      29.520   9.966  -8.744  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      30.193  10.761  -9.383  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      27.579   8.773  -8.679  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      28.456   9.432  -9.543  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      28.111   9.001  -7.251  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      29.576   9.479  -7.248  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      32.406  12.629  -5.095  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      32.387  14.116  -5.303  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      32.742  14.638  -4.038  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      32.024  15.435  -3.222  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      32.272  16.787  -3.157  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      31.555  17.574  -2.272  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      30.595  17.020  -1.457  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      30.349  15.667  -1.513  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      31.086  14.884  -2.376  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      29.708  18.113  -0.349  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6
+ENDMDL
+MODEL 16
+REMARK VINA RESULT:      -6.7      2.738      4.007
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      32.338  13.888  -5.114  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      31.178  11.827  -5.457  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      33.152  12.052  -6.349  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      32.254  12.517  -5.714  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      30.403  12.238  -5.010  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      29.966  10.433  -6.869  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      29.621  11.196  -7.759  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      29.340   8.691  -5.539  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      29.045   9.342  -6.738  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      30.462   9.500  -4.862  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      31.163  10.456  -5.847  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      31.588  13.977  -3.825  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      32.409  13.655  -2.610  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      32.915  14.911  -2.203  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      34.144  15.431  -2.400  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      34.303  16.744  -2.781  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      35.573  17.237  -3.027  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      36.679  16.429  -2.893  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      36.524  15.114  -2.520  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      35.255  14.621  -2.303  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      38.285  17.152  -3.221  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6
+ENDMDL
+MODEL 17
+REMARK VINA RESULT:      -6.4      2.590      4.073
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      32.327  13.824  -5.140  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      31.173  11.753  -5.446  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      33.050  12.047  -6.512  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      32.209  12.472  -5.779  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      30.438  12.133  -4.912  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      29.923  10.412  -6.876  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      29.561  11.206  -7.731  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      29.321   8.628  -5.591  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      29.001   9.321  -6.761  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      30.462   9.410  -4.914  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      31.143  10.396  -5.881  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      31.578  13.896  -3.850  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      32.450  14.059  -2.638  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      32.625  15.458  -2.535  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      31.736  16.395  -2.149  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      31.708  17.633  -2.751  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      30.818  18.593  -2.300  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      29.961  18.324  -1.258  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      29.991  17.091  -0.649  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      30.898  16.148  -1.084  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      28.837  19.622  -0.746  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6
+ENDMDL
+MODEL 18
+REMARK VINA RESULT:      -6.4      3.564      7.079
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      33.066  13.332  -5.858  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      31.887  14.002  -3.889  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      34.046  13.741  -3.751  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      33.045  13.688  -4.401  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      31.054  13.875  -4.397  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      30.353  14.381  -2.185  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      29.541  13.484  -2.358  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      30.641  16.576  -1.644  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      29.745  15.510  -1.544  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      31.834  16.073  -2.479  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      31.872  14.535  -2.567  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      32.651  11.916  -6.089  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      31.395  11.766  -6.898  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      30.373  11.693  -5.924  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      30.012  10.646  -5.155  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      30.074  10.722  -3.783  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      29.747   9.614  -3.020  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      29.357   8.438  -3.618  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      29.300   8.355  -4.990  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      29.655   9.453  -5.746  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      28.942   7.057  -2.554  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6
+ENDMDL
+MODEL 19
+REMARK VINA RESULT:      -6.4      5.150      8.969
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      31.217  16.419  -2.175  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      30.736  18.741  -1.877  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      29.581  17.300  -0.722  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      30.422  17.521  -1.541  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      31.366  18.921  -2.612  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      29.257  20.494  -2.251  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      28.543  20.051  -3.138  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      30.349  22.332  -1.459  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      29.308  21.926  -2.297  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      31.023  21.047  -0.940  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      30.136  19.805  -1.142  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      32.348  16.949  -2.994  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      32.745  16.066  -4.142  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      32.297  14.783  -3.751  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      32.013  13.716  -4.525  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      31.072  12.791  -4.134  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      30.838  11.677  -4.923  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      31.533  11.486  -6.094  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      32.480  12.405  -6.485  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      32.730  13.497  -5.682  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      31.159  10.023  -7.058  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6
+ENDMDL
+MODEL 20
+REMARK VINA RESULT:      -6.3      5.122      8.956
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      31.714  16.638  -1.133  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      29.933  16.830   0.449  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      29.838  18.052  -1.351  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      30.423  17.255  -0.682  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      30.454  16.240   1.042  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      28.777  17.535   2.339  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      29.652  18.079   2.995  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      26.938  16.190   2.407  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      27.733  17.034   3.185  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      27.601  16.114   1.019  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      28.617  17.251   0.799  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      31.593  16.025  -2.490  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      32.625  14.976  -2.787  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      32.485  14.749  -4.175  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      32.186  13.601  -4.817  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      32.774  13.292  -6.022  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      32.410  12.132  -6.685  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      31.467  11.284  -6.151  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      30.871  11.593  -4.950  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      31.217  12.763  -4.309  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      31.063   9.800  -7.071  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6
+ENDMDL

@@ -1,0 +1,17 @@
+receptor = data/structures/receptor/luxr_receptor.pdbqt
+ligand   = data/structures/ligands/hlc_control.pdbqt
+
+center_x = 32.338
+center_y = 15.720
+center_z = -2.894
+
+size_x = 20
+size_y = 20
+size_z = 20
+
+exhaustiveness = 32
+num_modes = 20
+energy_range = 4
+
+out = docking/output/docked_luxr_hlc.pdbqt
+log = docking/logs/vina_hlc.log

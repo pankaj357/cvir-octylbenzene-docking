@@ -1,0 +1,4 @@
+metric,value,n_heavy_atoms,n_automorphisms,method
+receptor_frame_rmsd_A,1.198,20,2,"symmetry-aware, no superposition (shared receptor frame)"
+aligned_rmsd_A_reference_only,0.557,20,2,independent ligand superposition - NOT the validation metric
+octylbenzene_hlc_centroid_distance_A,2.451,n/a,n/a,heavy-atom centroid (different chemotypes)

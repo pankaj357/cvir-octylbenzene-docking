@@ -1,0 +1,13 @@
+# Core scientific Python stack (versions as used; see environment.yml for conda)
+rdkit>=2026.3
+numpy>=2.4
+pandas>=3.1
+scipy>=1.17
+biopython>=1.88
+matplotlib>=3.10
+openbabel-wheel>=3.2 ; sys_platform != "darwin"   # on macOS install Open Babel via conda/homebrew
+
+# External binaries (not pip-installable at the required versions):
+#   AutoDock Vina 1.1.2   (official binary; required for reported docking)
+#   PLIP 3.0.1            (pip install plip  OR  conda -c bioconda plip)
+#   PyMOL open-source 3.1.0  (conda -c conda-forge pymol-open-source)

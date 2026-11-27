@@ -1,0 +1,14 @@
+ligand,protein_residue,sidechain,protein_atom,ligand_atom,donor,acceptor,donor_acceptor_distance_A,H_acceptor_distance_A,donor_angle_deg,classification
+HLC,TYR80,True,O3,O2,protein,ligand,4.01,3.41,124.7,weak/marginal
+HLC,ASP97,True,O3,Nam,ligand,protein,2.99,2.05,157.1,favourable
+HLC,SER155,True,O3,O2,protein,ligand,3.16,2.25,155.5,favourable
+C6-HSL,TYR80,True,O3,O2,protein,ligand,3.86,3.43,111.1,moderate
+C6-HSL,ASP97,True,O3,O2,protein,ligand,3.85,3.34,116.0,moderate
+C6-HSL,ASP97,True,O3,Nam,ligand,protein,3.72,3.17,116.7,moderate
+C6-HSL,SER155,True,O3,O2,protein,ligand,2.92,1.97,166.2,favourable
+C8-HSL,TYR80,True,O3,O2,protein,ligand,3.72,3.18,118.8,moderate
+C8-HSL,ASP97,True,O2,Nam,ligand,protein,3.97,3.05,157.2,weak/marginal
+C8-HSL,SER155,True,O3,O2,protein,ligand,3.29,2.39,153.3,favourable
+C10-HSL,TYR80,True,O3,O2,protein,ligand,3.76,3.20,119.8,moderate
+C10-HSL,ASP97,True,O2,Nam,ligand,protein,3.95,3.02,158.3,weak/marginal
+C10-HSL,SER155,True,O3,O2,protein,ligand,3.24,2.34,154.1,favourable

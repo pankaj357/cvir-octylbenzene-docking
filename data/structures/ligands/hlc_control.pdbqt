@@ -1,0 +1,47 @@
+REMARK  Name = hlc_chainA.pdb
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C4_8
+REMARK    2  A    between atoms: O3_7  and  C8_13
+REMARK    3  A    between atoms: O3_7  and  C9_14
+REMARK    4  A    between atoms: C5_10  and  C6_11
+REMARK    5  A    between atoms: C6_11  and  C7_12
+REMARK    6  A    between atoms: C7_12  and  C8_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C6  HLC A 266      29.631   9.472  -3.852  0.00  0.00    +0.091 C 
+ENDROOT
+BRANCH   1   4
+ATOM      2  N1  HLC A 266      29.289   9.557  -6.216  0.00  0.00    -0.196 N 
+ATOM      3  O4  HLC A 266      31.213   8.844  -5.485  0.00  0.00    -0.273 OA
+ATOM      4  C5  HLC A 266      30.126   9.282  -5.255  0.00  0.00    +0.242 C 
+ATOM      5  H   HLC A 266      28.428   9.998  -6.032  0.00  0.00    +0.000 HD
+BRANCH   2  11
+ATOM      6  C1  HLC A 266      29.992  10.602  -8.170  0.00  0.00    +0.337 C 
+ATOM      7  O1  HLC A 266      30.587  11.581  -7.745  0.00  0.00    -0.248 OA
+ATOM      8  C2  HLC A 266      28.576   9.812  -9.772  0.00  0.00    +0.211 C 
+ATOM      9  O2  HLC A 266      29.470  10.845  -9.483  0.00  0.00    -0.447 OA
+ATOM     10  C3  HLC A 266      28.493   8.934  -8.509  0.00  0.00    +0.081 C 
+ATOM     11  C4  HLC A 266      29.664   9.196  -7.543  0.00  0.00    +0.197 C 
+ENDBRANCH   2  11
+ENDBRANCH   1   4
+BRANCH   1  12
+ATOM     12  C7  HLC A 266      30.489  10.423  -3.084  0.00  0.00    +0.057 C 
+BRANCH  12  13
+ATOM     13  C8  HLC A 266      30.497  11.823  -3.627  0.00  0.00    +0.206 C 
+BRANCH  13  14
+ATOM     14  O3  HLC A 266      30.627  12.631  -2.474  0.00  0.00    -0.475 OA
+BRANCH  14  15
+ATOM     15  C9  HLC A 266      31.225  13.833  -2.348  0.00  0.00    +0.139 A 
+ATOM     16  C10 HLC A 266      32.485  14.052  -2.856  0.00  0.00    +0.038 A 
+ATOM     17  C11 HLC A 266      33.096  15.280  -2.667  0.00  0.00    +0.015 A 
+ATOM     18  C12 HLC A 266      32.457  16.285  -1.978  0.00  0.00    +0.058 A 
+ATOM     19  C13 HLC A 266      31.200  16.068  -1.462  0.00  0.00    +0.015 A 
+ATOM     20  C14 HLC A 266      30.608  14.834  -1.629  0.00  0.00    +0.038 A 
+ATOM     21 CL1  HLC A 266      33.317  17.845  -1.789  0.00  0.00    -0.082 Cl
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 6

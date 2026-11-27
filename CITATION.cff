@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "In silico assessment of octylbenzene binding to the CviR quorum-sensing receptor"
+abstract: >-
+  A validated, comparative, reproducible molecular-docking study of the
+  hydrophobic compound octylbenzene against the LuxR-family quorum-sensing
+  regulator CviR (PDB 3QP5), with docking validation, multi-seed convergence,
+  and comparative interaction analysis against the native agonist (C6-HSL) and
+  characterised antagonists (C8-HSL, C10-HSL, chlorolactone).
+authors:
+  - family-names: "Kumar"
+    given-names: "Pankaj"
+    affiliation: "ICAR - Indian Agricultural Research Institute, New Delhi, India"
+  - family-names: "Singh"
+    given-names: "Srishti"
+    affiliation: "ICAR - Indian Agricultural Research Institute, New Delhi, India"
+version: "1.0.0"
+date-released: "2026-10-24"
+license: "MIT"
+repository-code: "https://github.com/pankaj357/LuxR_Docking_Project"
+keywords:
+  - quorum sensing
+  - CviR
+  - LuxR
+  - molecular docking
+  - AutoDock Vina
+  - octylbenzene
+  - acyl-homoserine lactone
+  - chlorolactone
+  - PLIP
+url: "https://github.com/pankaj357/LuxR_Docking_Project"
+identifiers:
+  - type: "doi"
+    value: ""
+    description: "Add the DOI of the associated manuscript once published."

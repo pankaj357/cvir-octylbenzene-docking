@@ -1,0 +1,19 @@
+DOCKING CONVERGENCE - top-pose comparison
+============================================================
+Octylbenzene heavy atoms: 14; graph automorphisms: 2
+
+Top-pose Vina scores (kcal/mol):
+  main: -7.3
+  seed12345: -7.2
+  seed67890: -7.3
+  seed11111: -7.3
+  mean = -7.275, sd = 0.043, range = 0.100
+
+Symmetry-aware pairwise RMSD of top poses (Å):
+  main vs main: RMSD = 0.000 Å (receptor-frame)
+  seed12345 vs main: RMSD = 0.062 Å (receptor-frame)
+  seed67890 vs main: RMSD = 1.102 Å (receptor-frame)
+  seed11111 vs main: RMSD = 1.544 Å (receptor-frame)
+
+Converges to the same pocket/mode; larger RMSD reflects the
+flexible C8 alkyl tail rather than relocation of the anchor.

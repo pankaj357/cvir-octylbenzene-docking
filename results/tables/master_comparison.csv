@@ -1,0 +1,6 @@
+name,role,cid,MW,HA,cLogP,TPSA,HBD,HBA,rotB,score,DS_HA,hbonds,hydrophobic,pistacking,hbond_res,hydrophobic_res,pi_res
+Octylbenzene,Test compound (activity unknown),16607,190.33,14,4.59,0.00,0,0,7,-7.30,0.52,0,13,1,,"ILE153, ILE99, LEU100, LEU57, MET135, PHE115, PHE126, TRP111, TRP84, TYR80, TYR88",TRP111
+Chlorolactone (HLC),Synthetic antagonist (pure),HLC (3QP5),297.74,20,1.93,64.63,1,4,6,-8.00,0.40,3,8,1,"ASP97, SER155, TYR80","ILE153, ILE99, LEU100, LEU57, LEU85, PHE115, TRP111",TYR88
+C6-HSL,Native agonist (full),10058590,199.25,14,1.00,55.40,1,3,5,-6.60,0.47,4,6,0,"ASP97, SER155, TYR80","ILE99, MET135, PHE115, PHE126, TRP84, TYR88",
+C8-HSL,Partial agonist / partial antagonist,6914579,227.30,16,1.78,55.40,1,3,7,-7.10,0.44,3,9,0,"ASP97, SER155, TYR80","ILE153, ILE99, LEU100, LEU85, PHE115, TRP111, TYR80, TYR88",
+C10-HSL,Weak partial agonist / antagonist,10131281,255.36,18,2.56,55.40,1,3,9,-7.30,0.41,3,12,0,"ASP97, SER155, TYR80","ILE153, ILE99, LEU100, LEU57, LEU85, PHE115, TRP111, TYR80, TYR88",

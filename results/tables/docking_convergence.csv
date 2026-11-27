@@ -1,0 +1,5 @@
+run,top_pose_score_kcal_mol,receptor_frame_rmsd_vs_main_A,n_heavy_atoms,method
+main,-7.30,0.000,14,"symmetry-aware, no superposition (shared receptor frame)"
+seed12345,-7.20,0.062,14,"symmetry-aware, no superposition (shared receptor frame)"
+seed67890,-7.30,1.102,14,"symmetry-aware, no superposition (shared receptor frame)"
+seed11111,-7.30,1.544,14,"symmetry-aware, no superposition (shared receptor frame)"

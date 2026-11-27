@@ -1,0 +1,45 @@
+#################################################################
+# If you used AutoDock Vina in your work, please cite:          #
+#                                                               #
+# O. Trott, A. J. Olson,                                        #
+# AutoDock Vina: improving the speed and accuracy of docking    #
+# with a new scoring function, efficient optimization and       #
+# multithreading, Journal of Computational Chemistry 31 (2010)  #
+# 455-461                                                       #
+#                                                               #
+# DOI 10.1002/jcc.21334                                         #
+#                                                               #
+# Please see http://vina.scripps.edu for more information.      #
+#################################################################
+
+Detected 8 CPUs
+Reading input ... done.
+Setting up the scoring function ... done.
+Analyzing the binding site ... done.
+Using random seed: 11111
+Performing search ... done.
+Refining results ... done.
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1         -7.3      0.000      0.000
+   2         -7.2      0.062      1.293
+   3         -7.1      1.070      2.283
+   4         -6.9      0.975      2.663
+   5         -6.9      1.008      5.238
+   6         -6.9      1.167      1.891
+   7         -6.8      1.050      2.215
+   8         -6.8      1.431      2.119
+   9         -6.7      1.411      6.508
+  10         -6.7      1.402      6.405
+  11         -6.5      1.121      5.931
+  12         -6.4      1.216      5.988
+  13         -6.2      1.999      5.839
+  14         -6.2      1.599      3.526
+  15         -6.2      1.556      3.345
+  16         -6.0      1.662      6.328
+  17         -5.8      2.191      3.954
+  18         -5.7      3.310      5.743
+  19         -5.6      2.467      6.055
+Writing output ... done.

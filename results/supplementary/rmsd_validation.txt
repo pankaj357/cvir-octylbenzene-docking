@@ -1,0 +1,19 @@
+REDOKING / POSE VALIDATION (receptor-frame methodology)
+============================================================
+
+Receptor: 3QP5 chain A (rigid, identical reference frame); receptor not moved.
+Atom mapping: PDB atom name -> SMILES template (HLC_ROLE); RMSD minimised
+over the template graph-automorphism group (para-chlorophenyl ring flip).
+
+HLC template heavy atoms: 20
+Matched heavy atoms (crystal vs redocked): 20
+Graph automorphisms considered: 2
+Receptor-frame redock HLC RMSD (symmetry-aware, no superposition): 1.198 Å
+   [reference] independently-aligned RMSD (NOT used): 0.557 Å
+
+Interpretation: receptor-frame RMSD <= ~2.0 Å indicates the docking
+reproduced the crystallographic binding mode in the correct position.
+
+Octylbenzene vs crystallographic HLC:
+  direct heavy-atom RMSD not meaningful (different chemotypes).
+  heavy-atom centroid distance: 2.451 Å
